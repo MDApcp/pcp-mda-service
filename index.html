@@ -1,7 +1,7 @@
-<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>MDA Service | PCP 0.8</title><style>
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>MDA Service | PCP 0.8.1</title><style>
 :root{font-family:Inter,Segoe UI,Arial,sans-serif;color:#1d2939;background:#f5f7fa}*{box-sizing:border-box}body{margin:0}button,input,select,textarea{font:inherit}button{cursor:pointer}.shell{display:grid;grid-template-columns:230px 1fr;min-height:100vh}.side{background:#112b42;color:#dbe8f1;padding:26px 16px}.brand{font-size:21px;font-weight:800;letter-spacing:.8px;color:white}.sub{font-size:11px;opacity:.7;margin:5px 0 30px}.nav{display:block;width:100%;padding:12px 13px;border:0;background:transparent;color:#dce6ed;text-align:left;border-radius:9px;margin:3px 0}.nav.active,.nav:hover{background:#244961;color:#fff}.side small{display:block;margin-top:30px;line-height:1.6;color:#b4c5d1}.main{padding:26px 30px;max-width:1700px;width:100%;overflow:hidden}.head{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:22px}h1{font-size:26px;margin:0 0 6px}h2{font-size:17px;margin:0 0 12px}p{margin:4px 0}.muted{color:#64748b;font-size:13px}.btn{background:#163f5a;color:white;border:0;padding:10px 13px;border-radius:8px;font-size:13px}.btn.alt{background:white;border:1px solid #cbd5e1;color:#24435b}.btn.warn{background:#fff3d7;color:#855400}.toolbar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:17px}input,select,textarea{background:white;border:1px solid #cbd5e1;border-radius:8px;padding:10px;min-width:0}input[type=checkbox]{width:17px;height:17px}.search{width:270px}.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-bottom:20px}.stat,.panel{background:#fff;border:1px solid #e2e8f0;border-radius:13px;padding:17px}.stat strong{display:block;font-size:27px;margin-top:6px}.stat span{font-size:12px;color:#64748b}.board{display:grid;grid-template-columns:repeat(5,minmax(225px,1fr));gap:13px;overflow-x:auto}.lane{background:#eaf0f5;border-radius:12px;padding:12px;min-height:310px}.lane h2{display:flex;justify-content:space-between;align-items:center}.pill{font-size:11px;border-radius:99px;background:#dce7ef;padding:4px 8px}.card{background:white;border:1px solid #d9e3eb;border-left:4px solid #9aaebc;border-radius:9px;padding:12px;margin:9px 0;box-shadow:0 2px 5px #18314b0c;cursor:grab}.card.crit{border-left-color:#e24b4b}.card.high{border-left-color:#e6a23c}.card b{font-size:13px}.card .meta{font-size:12px;color:#64748b;margin-top:6px;line-height:1.45}.card .actions{display:flex;gap:5px;margin-top:10px;flex-wrap:wrap}.mini{font-size:11px;border:1px solid #d2dce5;border-radius:6px;background:#fff;padding:5px 7px}.rowcard{background:#fff;border:1px solid #e2e8f0;border-radius:10px;padding:13px;margin:8px 0;display:flex;justify-content:space-between;align-items:center;gap:15px}.rowcard .details{flex:1;min-width:0}.rowcard b{font-size:14px}.tag{font-size:11px;padding:4px 7px;border-radius:6px;background:#edf2f7;white-space:nowrap}.tag.red{background:#fee8e7;color:#a32929}.tag.orange{background:#fff0d6;color:#946009}.tag.green{background:#e2f7ec;color:#137746}.stack{display:grid;grid-template-columns:repeat(auto-fit,minmax(330px,1fr));gap:13px}.machine{background:#fff;border:1px solid #e2e8f0;border-radius:11px;padding:15px}.machine h2{margin:0 0 4px}.machine .card{margin:7px 0}.empty{padding:20px;color:#94a3b8;text-align:center;font-size:13px;border:1px dashed #cbd5e1;border-radius:8px}.tablewrap{overflow-x:auto}.tbl{width:100%;border-collapse:collapse;background:white}.tbl th,.tbl td{padding:12px;text-align:left;border-bottom:1px solid #e7edf3;font-size:13px}.tbl th{color:#64748b;font-size:12px}.footer{font-size:12px;color:#64748b;margin-top:22px}.hidden{display:none!important}.modalback{position:fixed;inset:0;background:#14283bb8;display:flex;align-items:center;justify-content:center;padding:15px;z-index:20}.modal{background:white;padding:24px;border-radius:14px;width:min(620px,100%);max-height:90vh;overflow:auto}.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.field{display:flex;flex-direction:column;gap:5px;font-size:12px;color:#64748b;margin:12px 0}.field input,.field select,.field textarea{width:100%;color:#1d2939}.modalfooter{display:flex;justify-content:flex-end;gap:8px;margin-top:20px}.notice{background:#fff9e9;border:1px solid #f1dba0;border-radius:9px;padding:11px 14px;font-size:13px;margin-bottom:17px}.ok{background:#e5f6ed;border-color:#9bd6b6}.dragover{outline:2px dashed #417aa5}.checkline{display:flex;align-items:center;gap:9px}.checkline.done{text-decoration:line-through;color:#94a3b8}@media(max-width:1050px){.shell{grid-template-columns:1fr}.side{padding:15px}.side .sub,.side small{display:none}.side .navs{display:flex;flex-wrap:wrap}.side .nav{width:auto}.main{padding:17px}.stats{grid-template-columns:repeat(2,1fr)}}@media(max-width:620px){.stats{grid-template-columns:1fr 1fr}.board{grid-template-columns:repeat(5,240px)}.formgrid{grid-template-columns:1fr}}
 .card .responsavel{font-size:11px;font-weight:700;color:#225577;margin-top:7px}.info-box{background:#eaf4ff;border:1px solid #b9d6ef;padding:12px;border-radius:10px;margin-bottom:15px;font-size:13px}.pending-item{padding:10px 12px;border-left:3px solid #e6a23c;background:#fffaf1;margin:8px 0;border-radius:5px;font-size:13px}.two-actions{display:flex;gap:7px;flex-wrap:wrap}.full{grid-column:1/-1}.route-header{margin-top:20px;border-top:1px solid #e2e8f0;padding-top:17px}.step{border:1px solid #e2e8f0;border-radius:9px;padding:12px;margin:9px 0;background:#f9fbfd}.step .checkline{font-size:14px;font-weight:600}.todoitem{display:flex;align-items:center;gap:10px;border:1px solid #e2e8f0;padding:12px;border-radius:9px;margin:8px 0}.todoitem select{max-width:180px;font-size:12px}.todoitem .checkline{min-width:0}@media(max-width:620px){.todoitem{flex-wrap:wrap}.todoitem select{max-width:none;width:100%}} 
-.auth{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.sync{padding:10px 14px;background:#eaf4ff;border:1px solid #b9d6ef;border-radius:9px;margin-bottom:15px}.panel{margin-bottom:14px}.readonly{font-size:12px;color:#627589}.tbl td{vertical-align:top}.small{font-size:12px}.lane{min-width:220px}.card{cursor:default}.stepdone{color:#16804a}.error{background:#fee8e7;border-color:#e9a7a7}button:disabled{opacity:.5;cursor:not-allowed}.front-group{margin:20px 0 28px}.front-group-header{display:flex;align-items:center;gap:12px;margin-bottom:10px;padding-bottom:8px;border-bottom:1px solid #dce5ed}.front-group-header h2{margin:0}.front-card{margin:0;display:flex;flex-direction:column;gap:9px;min-height:210px}.front-card-top{display:flex;align-items:flex-start;justify-content:space-between;gap:8px}.front-card-top b{font-size:14px;line-height:1.4;overflow-wrap:anywhere}.front-description{font-size:13px;font-weight:600;line-height:1.4}.front-id{font-size:11px;color:#64748b}.front-details{display:grid;grid-template-columns:1fr 1fr;gap:10px;border-top:1px solid #eef2f6;padding-top:9px}.front-details div,.front-next{display:flex;flex-direction:column;gap:3px;min-width:0}.front-details small,.front-next small{color:#64748b;font-size:11px}.front-details span,.front-next span{font-size:12px;overflow-wrap:anywhere}.front-next{margin-top:auto}.front-card .actions{margin-top:3px}.front-card .mini{font-size:12px;padding:7px 11px}.front-group .stack{grid-template-columns:repeat(auto-fill,minmax(290px,1fr))}@media(max-width:620px){.front-group .stack{grid-template-columns:1fr}.search{width:100%}} </style></head><body><div class="shell"><aside class="side"><div class="brand">MDA SERVICE</div><div class="sub">PCP 0.8 · SharePoint</div><div class="navs" id="nav"></div><small>Dados lidos diretamente do SharePoint.<br>Operações podem ser concluídas com confirmação e histórico.</small></aside><main class="main"><div class="head"><div><h1 id="title">Visão geral</h1><p class="muted">Produção compartilhada · MDA Service</p></div><div class="auth"><span id="who" class="muted">Desconectado</span><button class="btn" id="login">Entrar com Microsoft</button><button class="btn alt" id="refresh" disabled>Atualizar dados</button><button class="btn alt" id="logout" hidden>Sair</button></div></div><div id="status" class="sync">Entre com sua conta Microsoft para consultar os dados.</div><div id="app"></div><div class="footer">PCP 0.8 · SharePoint sincronizado · Alterações de operações mediante confirmação.</div></main></div><div id="modalRoot"></div><script src="https://cdn.jsdelivr.net/npm/@azure/msal-browser@3.28.1/lib/msal-browser.min.js"></script><script>
+.auth{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.sync{padding:10px 14px;background:#eaf4ff;border:1px solid #b9d6ef;border-radius:9px;margin-bottom:15px}.panel{margin-bottom:14px}.readonly{font-size:12px;color:#627589}.tbl td{vertical-align:top}.small{font-size:12px}.lane{min-width:220px}.card{cursor:default}.stepdone{color:#16804a}.error{background:#fee8e7;border-color:#e9a7a7}button:disabled{opacity:.5;cursor:not-allowed}.front-group{margin:20px 0 28px}.front-group-header{display:flex;align-items:center;gap:12px;margin-bottom:10px;padding-bottom:8px;border-bottom:1px solid #dce5ed}.front-group-header h2{margin:0}.front-card{margin:0;display:flex;flex-direction:column;gap:9px;min-height:210px}.front-card-top{display:flex;align-items:flex-start;justify-content:space-between;gap:8px}.front-card-top b{font-size:14px;line-height:1.4;overflow-wrap:anywhere}.front-description{font-size:13px;font-weight:600;line-height:1.4}.front-id{font-size:11px;color:#64748b}.front-details{display:grid;grid-template-columns:1fr 1fr;gap:10px;border-top:1px solid #eef2f6;padding-top:9px}.front-details div,.front-next{display:flex;flex-direction:column;gap:3px;min-width:0}.front-details small,.front-next small{color:#64748b;font-size:11px}.front-details span,.front-next span{font-size:12px;overflow-wrap:anywhere}.front-next{margin-top:auto}.front-card .actions{margin-top:3px}.front-card .mini{font-size:12px;padding:7px 11px}.front-group .stack{grid-template-columns:repeat(auto-fill,minmax(290px,1fr))}@media(max-width:620px){.front-group .stack{grid-template-columns:1fr}.search{width:100%}} .route-modal{width:min(760px,100%)}.route-top,.step-top,.progress-label{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}.route-summary{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px;margin:16px 0}.route-summary div{background:#f1f5f9;border-radius:8px;padding:10px;overflow-wrap:anywhere}.route-summary small{display:block;color:#64748b;font-size:11px;margin-bottom:5px}.route-summary b{font-size:13px}.step-actions{display:flex;gap:7px;align-items:center;flex-wrap:wrap;margin-top:10px}.step-actions .mini{font-size:12px;padding:7px 10px}.step-actions .btn{padding:7px 12px}.step-actions .danger{color:#a32929;border-color:#efcaca}.current-step{border-color:#a4c7e0;border-left:4px solid #3174a3}.progress{height:8px;background:#e6edf3;border-radius:9px;overflow:hidden;margin:8px 0 14px}.progress i{display:block;height:100%;background:#297b55}.progress-label{font-size:12px;color:#64748b}.prewrap{white-space:pre-wrap;overflow-wrap:anywhere}.route-alert{background:#fff5da;color:#855400;border-radius:6px;padding:7px;font-size:11px;overflow-wrap:anywhere}.notice .btn{margin-top:8px}#formError{color:#a32929}.route-modal .tag{white-space:normal;text-align:right}@media(max-width:620px){.route-summary{grid-template-columns:1fr 1fr}.route-top{flex-wrap:wrap}.route-modal{padding:16px}} </style></head><body><div class="shell"><aside class="side"><div class="brand">MDA SERVICE</div><div class="sub">PCP 0.8.1 · SharePoint</div><div class="navs" id="nav"></div><small>Dados lidos diretamente do SharePoint.<br>Edite frentes e roteiros com registro de histórico.</small></aside><main class="main"><div class="head"><div><h1 id="title">Visão geral</h1><p class="muted">Produção compartilhada · MDA Service</p></div><div class="auth"><span id="who" class="muted">Desconectado</span><button class="btn" id="login">Entrar com Microsoft</button><button class="btn alt" id="refresh" disabled>Atualizar dados</button><button class="btn alt" id="logout" hidden>Sair</button></div></div><div id="status" class="sync">Entre com sua conta Microsoft para consultar os dados.</div><div id="app"></div><div class="footer">PCP 0.8.1 · SharePoint sincronizado · Edição de frentes e roteiros com histórico.</div></main></div><div id="modalRoot"></div><script src="https://cdn.jsdelivr.net/npm/@azure/msal-browser@3.28.1/lib/msal-browser.min.js"></script><script>
 const CLIENT='8b57e075-3b4f-466e-b70a-c95a6eb7a366';
 const TENANT='cb134515-9fef-4622-b98b-94c58d97b4f9';
 const SITE='mdaservice446.sharepoint.com,5b5dce39-6a7d-425d-9a14-6b571121913d,1d868a00-21bf-447d-b167-f99215a20fae';
@@ -9,13 +9,13 @@ const LISTS={Pedidos:'c536690e-926e-4c1d-842c-085e4c32cb81',Frentes:'be3b6a41-b6
 const $=id=>document.getElementById(id), esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const names=['Visão geral','Quadro de itens','Frentes de fabricação','Filas por máquina','Pedidos','Meu To Do','Histórico','Conferências'];
 const pages=['visao','quadro','frentes','maquinas','pedidos','pendencias','historico','conferencias'];
-let page='visao',account=null,client=null,db={},columns={},lastSync='',busy=false;
+let page='visao',account=null,client=null,db={},columns={},lastSync='',busy=false,ready=false,syncing=false;
 function status(msg,error=false){$('status').textContent=msg;$('status').classList.toggle('error',error)}
 function date(v){if(!v)return '—';const d=new Date(v);return isNaN(d)?esc(v):d.toLocaleDateString('pt-BR',{timeZone:'UTC'})}
 function field(o,...keys){for(const k of keys){if(o?.[k]!==undefined&&o[k]!==null)return o[k]}return ''}
-function get(row,name,...aliases){const f=row.fields||{};const meta=columns[name]||{};for(const alias of aliases){const internal=meta[alias];if(internal&&f[internal]!==undefined)return f[internal];if(f[alias]!==undefined)return f[alias]}return ''}
+function get(row,name,...aliases){const f=row?.fields||{},meta=columns[name]||{};for(const alias of aliases){for(const k of [alias==='Title'?'Title':meta[alias],alias]){if(k&&f[k]!==undefined&&f[k]!==null&&f[k]!=='')return f[k]}}return ''}
 function items(name){return db[name]||[]}
-function render(){ $('nav').innerHTML=pages.map((p,i)=>`<button class="nav ${page===p?'active':''}" data-page="${p}">${names[i]}</button>`).join('');$('title').textContent=names[pages.indexOf(page)];$('app').innerHTML=({visao,quadro,frentes,maquinas,pedidos,pendencias,historico,conferencias}[page])();document.querySelectorAll('[data-page]').forEach(b=>b.onclick=()=>{page=b.dataset.page;render()});document.querySelectorAll('[data-front]').forEach(b=>b.onclick=()=>showFront(b.dataset.front));document.querySelectorAll('[data-new-order]').forEach(b=>b.onclick=()=>openOrderForm());document.querySelectorAll('[data-new-front]').forEach(b=>b.onclick=()=>openFrontForm());document.querySelectorAll('[data-add-operation]').forEach(b=>b.onclick=()=>openOperationForm(b.dataset.addOperation));const search=$('frontSearch');if(search){search.oninput=()=>{frontFilter=search.value;const at=search.selectionStart;render();const fresh=$('frontSearch');fresh.focus();fresh.setSelectionRange(at,at)}}}
+function render(){ $('nav').innerHTML=pages.map((p,i)=>`<button class="nav ${page===p?'active':''}" data-page="${p}">${names[i]}</button>`).join('');$('title').textContent=names[pages.indexOf(page)];$('app').innerHTML=({visao,quadro,frentes,maquinas,pedidos,pendencias,historico,conferencias}[page])();document.querySelectorAll('[data-page]').forEach(b=>b.onclick=()=>{page=b.dataset.page;render()});document.querySelectorAll('[data-front]').forEach(b=>b.onclick=()=>showFront(b.dataset.front));document.querySelectorAll('[data-new-order]').forEach(b=>b.onclick=()=>openOrderForm());document.querySelectorAll('[data-new-front]').forEach(b=>b.onclick=()=>openFrontForm());document.querySelectorAll('[data-add-operation]').forEach(b=>b.onclick=()=>openOperationForm(b.dataset.addOperation));const alerts=$('alertsFilter');if(alerts)alerts.onclick=()=>{alertsOnly=!alertsOnly;render()};const search=$('frontSearch');if(search){search.oninput=()=>{frontFilter=search.value;const at=search.selectionStart;render();const fresh=$('frontSearch');fresh.focus();fresh.setSelectionRange(at,at)}}}
 function listTable(headers,rows){return `<div class="panel tablewrap"><table class="tbl"><thead><tr>${headers.map(h=>`<th>${esc(h)}</th>`).join('')}</tr></thead><tbody>${rows.join('')||`<tr><td colspan="${headers.length}">Nenhum registro encontrado.</td></tr>`}</tbody></table></div>`}
 function td(...values){return '<tr>'+values.map(v=>`<td>${v}</td>`).join('')+'</tr>'}
 function count(name){return items(name).length}
@@ -23,86 +23,320 @@ function visao(){const stats=[['Pedidos',count('Pedidos')],['Frentes',count('Fre
 function frontTitle(x){const id=String(get(x,'Frentes','ID Original','Title')||'').trim();const pedido=String(get(x,'Frentes','Pedido')||'').trim();const pos=String(get(x,'Frentes','Posição')||'').trim();if(id&&!/^\d+$/.test(id))return id;return [pedido||'Pedido não informado',pos?'POS '+pos:''].filter(Boolean).join(' · ')||id||'Frente sem identificação'}
 function frontIdentity(x){const id=String(get(x,'Frentes','ID Original','Title')||'').trim();const pedido=String(get(x,'Frentes','Pedido')||'').trim();const pos=String(get(x,'Frentes','Posição')||'').trim();const desc=String(get(x,'Frentes','Descrição')||'').trim();return {id,pedido,pos,desc}}
 function frontSearchText(x){const a=frontIdentity(x);return [a.id,a.pedido,a.pos,a.desc,get(x,'Frentes','Máquina'),get(x,'Frentes','Operador')].join(' ').toLocaleLowerCase('pt-BR')}
-let frontFilter='';
+let frontFilter='',alertsOnly=false;
 function frontStatus(x){return get(x,'Frentes','Status')||'Aguardando confirmação'}
-function linkedOps(x){const id=String(get(x,'Frentes','ID Original','Title')).trim();return items('Operações').filter(o=>String(get(o,'Operações','ID Frente','Title')).split('|')[0].trim()===id).sort((a,b)=>Number(get(a,'Operações','Sequência')||0)-Number(get(b,'Operações','Sequência')||0))}
-function isExternal(o){const v=[get(o,'Operações','Setor'),get(o,'Operações','Fornecedor')].join(' ').toLowerCase();return /extern|terceir|tratamento t[eé]rmico|pintura|jateamento|solda externa/.test(v)}
-function derivedStatus(x){const ops=linkedOps(x);if(!ops.length)return frontStatus(x);const next=ops.find(o=>!get(o,'Operações','Concluída'));if(!next)return 'Concluído';return isExternal(next)?'Serviço externo':frontStatus(x)}
+function linkedOps(x){return routeFor(x)}
 
-function frontCard(x){const a=frontIdentity(x),idLabel=a.id&&a.id!==frontTitle(x)?`<span class="front-id">ID: ${esc(a.id)}</span>`:'';return `<div class="card front-card"><div class="front-card-top"><b>${esc(frontTitle(x))}</b><span class="tag">${esc(frontStatus(x))}</span></div><div class="front-description">${esc(a.desc||'Descrição não informada')}</div>${idLabel}<div class="front-details"><div><small>Máquina</small><span>${esc(get(x,'Frentes','Máquina')||'Não definida')}</span></div><div><small>Responsável</small><span>${esc(get(x,'Frentes','Operador')||'Não definido')}</span></div></div><div class="front-next"><small>Próxima operação</small><span>${esc(get(x,'Frentes','Próxima operação')||'Não definida')}</span></div><div class="actions"><button class="mini" data-front="${esc(x.id)}">Ver roteiro</button></div></div>`}
+function frontCard(x){const a=frontIdentity(x),idLabel=a.id&&a.id!==frontTitle(x)?`<span class="front-id">ID: ${esc(a.id)}</span>`:'';return `<div class="card front-card"><div class="front-card-top"><b>${esc(frontTitle(x))}</b><span class="tag">${esc(frontStatus(x))}</span></div><div class="front-description">${esc(a.desc||'Descrição não informada')}</div>${idLabel}<div class="front-details"><div><small>Máquina</small><span>${esc(get(x,'Frentes','Máquina')||'Não definida')}</span></div><div><small>Responsável</small><span>${esc(get(x,'Frentes','Operador')||'Não definido')}</span></div></div><div class="front-next"><small>Próxima operação</small><span>${esc(get(x,'Frentes','Próxima operação')||'Não definida')}</span></div>${mismatch(x)?`<div class="route-alert" title="${esc(mismatch(x))}">⚠ ${esc(mismatch(x))}</div>`: ''}<div class="actions"><button class="mini" data-front="${esc(x.id)}">Ver roteiro</button></div></div>`}
 
 function quadro(){const lanes=[['Aguardando / bloqueado',['Aguardando confirmação','Bloqueado']],['Liberado / fila',['Liberado','Na fila']],['Em fabricação',['Em fabricação']],['Serviços externos',['Serviço externo','Aguardando retorno']],['Concluído',['Finalizado','Concluído']]];return `<div class="board">${lanes.map(([label,ss])=>{let arr=items('Frentes').filter(x=>ss.includes(frontStatus(x)));return `<section class="lane"><h2>${label}<span class="pill">${arr.length}</span></h2>${arr.map(frontCard).join('')||'<div class="empty">Nenhuma frente</div>'}</section>`}).join('')}</div><p class="muted">Operações podem ser concluídas no roteiro. Cadastre novas frentes na aba Frentes de fabricação.</p>`}
-function frentes(){const groups=new Map();const filtered=items('Frentes').filter(x=>frontSearchText(x).includes(frontFilter.toLocaleLowerCase('pt-BR')));for(const x of filtered){const order=String(get(x,'Frentes','Pedido')||'Pedido não informado').trim()||'Pedido não informado';if(!groups.has(order))groups.set(order,[]);groups.get(order).push(x)}const sorted=[...groups.entries()].sort((a,b)=>a[0].localeCompare(b[0],'pt-BR',{numeric:true}));return `<div class="panel"><div class="toolbar"><button class="btn" data-new-front ${!account?'disabled':''}>+ Nova frente</button><input id="frontSearch" class="search" placeholder="Buscar pedido, posição, peça, máquina..." value="${esc(frontFilter)}" aria-label="Pesquisar frentes"><span class="muted" id="frontCount">${filtered.length} de ${items('Frentes').length} frentes</span></div><p class="muted">Frentes agrupadas por pedido. Abra uma frente para consultar ou adicionar operações.</p></div><div id="frontGroups">${sorted.map(([order,arr])=>`<section class="front-group"><div class="front-group-header"><h2>Pedido ${esc(order)}</h2><span class="pill">${arr.length} frente${arr.length===1?'':'s'}</span></div><div class="stack">${arr.map(frontCard).join('')}</div></section>`).join('')||'<div class="empty">Nenhuma frente encontrada.</div>'}</div>`}
+function frentes(){const groups=new Map();const filtered=items('Frentes').filter(x=>frontSearchText(x).includes(frontFilter.toLocaleLowerCase('pt-BR'))&&(!alertsOnly||mismatch(x)));for(const x of filtered){const order=String(get(x,'Frentes','Pedido')||'Pedido não informado').trim()||'Pedido não informado';if(!groups.has(order))groups.set(order,[]);groups.get(order).push(x)}const sorted=[...groups.entries()].sort((a,b)=>a[0].localeCompare(b[0],'pt-BR',{numeric:true}));return `<div class="panel"><div class="toolbar"><button class="btn" data-new-front ${canEdit()?'':'disabled'}>+ Nova frente</button><input id="frontSearch" class="search" placeholder="Buscar pedido, posição, peça, máquina..." value="${esc(frontFilter)}" aria-label="Pesquisar frentes"><button class="btn ${alertsOnly?'warn':'alt'}" id="alertsFilter">${alertsOnly?'Mostrar todas':'Conferir inconsistências'} (${items('Frentes').filter(mismatch).length})</button><span class="muted" id="frontCount">${filtered.length} de ${items('Frentes').length} frentes</span></div><p class="muted">Frentes agrupadas por pedido. Abra uma frente para editar o cartão, atribuir recursos e organizar o roteiro.</p></div><div id="frontGroups">${sorted.map(([order,arr])=>`<section class="front-group"><div class="front-group-header"><h2>Pedido ${esc(order)}</h2><span class="pill">${arr.length} frente${arr.length===1?'':'s'}</span></div><div class="stack">${arr.map(frontCard).join('')}</div></section>`).join('')||'<div class="empty">Nenhuma frente encontrada.</div>'}</div>`}
 
 function maquinas(){const group={};items('Frentes').forEach(x=>{const m=get(x,'Frentes','Máquina')||'Sem máquina definida';(group[m]??=[]).push(x)});return `<div class="stack">${Object.entries(group).sort(([a],[b])=>a.localeCompare(b)).map(([m,arr])=>`<div class="machine"><h2>${esc(m)} <span class="pill">${arr.length}</span></h2>${arr.map(frontCard).join('')}</div>`).join('')||'<div class="empty">Sem máquinas atribuídas.</div>'}</div><p class="muted">As 14 máquinas do PCP 0.7 não foram importadas como cadastro independente; aqui aparecem as máquinas atribuídas às frentes.</p>`}
-function pedidos(){return `<div class="toolbar"><button class="btn" data-new-order ${!account?'disabled':''}>+ Novo pedido</button></div>`+listTable(['Pedido','Cliente','Descrição','Entrega','Situação','Observações'],items('Pedidos').map(x=>td(esc(get(x,'Pedidos','Pedido','Title')),esc(get(x,'Pedidos','Cliente')),esc(get(x,'Pedidos','Descrição')),date(get(x,'Pedidos','Data de entrega')),esc(get(x,'Pedidos','Situação')),esc(get(x,'Pedidos','Observações')))))}
+function pedidos(){return `<div class="toolbar"><button class="btn" data-new-order ${canEdit()?'':'disabled'}>+ Novo pedido</button></div>`+listTable(['Pedido','Cliente','Descrição','Entrega','Situação','Observações'],items('Pedidos').map(x=>td(esc(get(x,'Pedidos','Pedido','Title')),esc(get(x,'Pedidos','Cliente')),esc(get(x,'Pedidos','Descrição')),date(get(x,'Pedidos','Data de entrega')),esc(get(x,'Pedidos','Situação')),esc(get(x,'Pedidos','Observações')))))}
 function pendencias(){return listTable(['Pendência','Pedido','ID Frente','Responsável','Prioridade','Situação','Concluída'],items('Pendências').map(x=>td(esc(get(x,'Pendências','ID Original','Title')),esc(get(x,'Pendências','Pedido')),esc(get(x,'Pendências','ID Frente')),esc(get(x,'Pendências','Responsável')),esc(get(x,'Pendências','Prioridade')),esc(get(x,'Pendências','Situação')),get(x,'Pendências','Concluída')?'Sim':'Não')))}
-function historico(){return listTable(['Movimentação','Pedido','Tipo','Responsável','Data','Observações'],items('Histórico').slice().reverse().map(x=>td(esc(get(x,'Histórico','Movimentação','Title')),esc(get(x,'Histórico','Pedido')),esc(get(x,'Histórico','Tipo de alteração')),esc(get(x,'Histórico','Responsável')),date(get(x,'Histórico','Data da alteração')),esc(get(x,'Histórico','Observações')))))}
+function historico(){return listTable(['Movimentação','Frente','Tipo','Campo','Antes','Depois','Responsável','Data','Observações'],items('Histórico').slice().sort((a,b)=>String(get(b,'Histórico','Data da alteração')).localeCompare(String(get(a,'Histórico','Data da alteração')))).map(x=>td(esc(get(x,'Histórico','Movimentação','Title')),esc(get(x,'Histórico','ID Frente')),esc(get(x,'Histórico','Tipo de alteração')),esc(get(x,'Histórico','Campo alterado')),esc(get(x,'Histórico','Valor anterior')),esc(get(x,'Histórico','Valor novo')),esc(get(x,'Histórico','Responsável')),date(get(x,'Histórico','Data da alteração')),esc(get(x,'Histórico','Observações')))))}
 function conferencias(){return listTable(['Conferência','ID Frente','Data','Responsável','Situação'],items('Conferências').map(x=>td(esc(get(x,'Conferências','Conferência','Title')),esc(get(x,'Conferências','ID Frente')),date(get(x,'Conferências','Data da conferência')),esc(get(x,'Conferências','Responsável pela conferência')),esc(get(x,'Conferências','Situação encontrada')))))}
-function showFront(id){const x=items('Frentes').find(x=>String(x.id)===String(id));if(!x)return;const original=get(x,'Frentes','ID Original','Title');const linked=linkedOps(x);const body=`<h2>${esc(frontTitle(x))}</h2><p class="muted">Pedido: ${esc(get(x,'Frentes','Pedido'))} · Posição: ${esc(get(x,'Frentes','Posição'))}</p><p>${esc(get(x,'Frentes','Descrição'))}</p><p class="muted">Próxima operação: ${esc(get(x,'Frentes','Próxima operação'))}</p><h2 class="route-header">Roteiro / operações (${linked.length})</h2><div class="toolbar"><button class="btn alt" data-add-operation="${esc(x.id)}" ${!account?'disabled':''}>+ Adicionar operação</button></div>${linked.map(o=>`<div class="step"><b>${esc(get(o,'Operações','Sequência'))}. ${esc(get(o,'Operações','Setor'))}</b> · ${esc(get(o,'Operações','Máquina'))}<p class="muted">${esc(get(o,'Operações','Responsável'))} ${esc(get(o,'Operações','Fornecedor'))}</p><span class="tag ${get(o,'Operações','Concluída')?'green':''}">${get(o,'Operações','Concluída')?'Concluída':'Pendente'}</span><p class="muted">${esc(get(o,'Operações','Observações'))}</p>${!get(o,'Operações','Concluída')?`<div style="margin-top:10px"><button class="btn" data-complete="${esc(o.id)}" ${busy?'disabled':''}>Concluir operação</button></div>`:''}</div>`).join('')||'<div class="empty">Nenhuma operação vinculada pelo ID Frente.</div>'}<div class="modalfooter"><button class="btn alt" id="closeModal">Fechar</button></div>`;$('modalRoot').innerHTML=`<div class="modalback"><div class="modal">${body}</div></div>`;$('closeModal').onclick=()=>$('modalRoot').innerHTML='';document.querySelectorAll('[data-complete]').forEach(b=>b.onclick=()=>completeOperation(id,b.dataset.complete));document.querySelectorAll('[data-add-operation]').forEach(b=>b.onclick=()=>openOperationForm(b.dataset.addOperation));const search=$('frontSearch');if(search){search.oninput=()=>{frontFilter=search.value;const at=search.selectionStart;render();const fresh=$('frontSearch');fresh.focus();fresh.setSelectionRange(at,at)}}}
-
 function apiRoot(name){return 'https://graph.microsoft.com/v1.0/sites/'+SITE+'/lists/'+LISTS[name]+'/items'}
-async function writeGraph(url,method,body,access){const r=await fetch(url,{method,headers:{Authorization:'Bearer '+access,'Content-Type':'application/json'},body:JSON.stringify(body)});if(!r.ok)throw Error('Graph HTTP '+r.status+': '+(await r.text()).slice(0,350));if(r.status===204)return null;const t=await r.text();return t?JSON.parse(t):null}
-function payload(name,values){const map=columns[name]||{},out={};for(const [label,value] of Object.entries(values)){const key=map[label]||label;if(key==='LinkTitle')throw Error('Coluna de título inválida: '+label);out[key]=value}return out}
-async function completeOperation(frontId,opId){
- if(busy)return;
- const front=items('Frentes').find(x=>String(x.id)===String(frontId));const op=items('Operações').find(x=>String(x.id)===String(opId));
- if(!front||!op||!linkedOps(front).some(x=>String(x.id)===String(opId))){alert('Operação não vinculada a esta frente.');return}
- if(get(op,'Operações','Concluída')){alert('Esta operação já está concluída. Atualize os dados.');return}
- const nextPending=linkedOps(front).find(x=>!get(x,'Operações','Concluída'));
- if(String(nextPending?.id)!==String(opId)){alert('Conclua primeiro a operação anterior do roteiro.');return}
- const seq=get(op,'Operações','Sequência'),label=get(op,'Operações','Setor');
- if(!confirm('Confirmar conclusão da operação '+seq+' — '+label+'?\n\nA alteração será gravada no SharePoint e identificada no histórico.'))return;
- busy=true;let opSaved=false;status('Verificando operação no SharePoint...');
- try{
-  const access=await token();const fresh=await graph(apiRoot('Operações')+'/'+encodeURIComponent(opId)+'?$expand=fields',access);
-  if(get(fresh,'Operações','Concluída'))throw Error('A operação já foi concluída por outra pessoa. Atualize os dados.');
-  const now=new Date().toISOString(),actor=account?.username||'Usuário Microsoft';
-  await writeGraph(apiRoot('Operações')+'/'+encodeURIComponent(opId)+'/fields','PATCH',payload('Operações',{'Concluída':true,'Data de conclusão':now}),access);opSaved=true;
-  const ops=linkedOps(front);const pending=ops.find(x=>String(x.id)!==String(opId)&&!get(x,'Operações','Concluída'));
-  const nextLabel=pending?get(pending,'Operações','Setor'):'Todas as operações concluídas';
-  const updates={'Próxima operação':nextLabel};
-  if(!pending)updates['Status']='Concluído';
-  else if(isExternal(pending))updates['Status']='Serviço externo';
-  else updates['Status']='Liberado';
-  if(pending){updates['Setor']=get(pending,'Operações','Setor')||'';updates['Máquina']=get(pending,'Operações','Máquina')||'';updates['Operador']=get(pending,'Operações','Responsável')||'';updates['Fornecedor']=get(pending,'Operações','Fornecedor')||''}
-  else {updates['Setor']='';updates['Máquina']='';updates['Operador']='';updates['Fornecedor']=''}
-  const errors=[];
-  try{await writeGraph(apiRoot('Frentes')+'/'+encodeURIComponent(frontId)+'/fields','PATCH',payload('Frentes',updates),access)}catch(e){errors.push('Frente: '+e.message)}
-  try{await writeGraph(apiRoot('Histórico'),'POST',{fields:payload('Histórico',{'Title':'Conclusão operação '+seq+' - '+get(front,'Frentes','ID Original','Title'),'ID Frente':get(front,'Frentes','ID Original','Title'),'Tipo de alteração':'Conclusão de operação','Campo alterado':'Concluída','Valor anterior':'Não','Valor novo':'Sim','Responsável':actor,'Data da alteração':now,'Observações':'Operação '+seq+' ('+label+'). Próxima etapa: '+nextLabel+'. Pedido: '+get(front,'Frentes','Pedido')})},access)}catch(e){errors.push('Histórico: '+e.message)}
-  await sync();showFront(frontId);
-  if(errors.length){status('Operação concluída, mas houve falha parcial: '+errors.join(' | '),true);alert('Operação concluída. Atenção: '+errors.join(' | '))}
-  else status('Operação '+seq+' concluída por '+actor+'. Frente atualizada e histórico registrado.');
- }catch(e){status((opSaved?'Operação gravada; verifique atualização: ':'Não foi possível concluir: ')+e.message,true);alert(e.message);if(opSaved)await sync()}
- finally{busy=false}
-}
-
-
+async function writeGraph(url,method,body,access,version){const headers={Authorization:'Bearer '+access,'Content-Type':'application/json'};if(version)headers['If-Match']=version;const r=await fetch(url,{method,headers,...(body===undefined?{}:{body:JSON.stringify(body)})});if(r.status===412)throw Error('Outro usuário alterou este registro. Atualize os dados antes de tentar novamente.');if(!r.ok)throw Error('Graph HTTP '+r.status+': '+(await r.text()).slice(0,350));if(r.status===204)return null;const t=await r.text();return t?JSON.parse(t):null}
+function payload(name,values){const map=columns[name]||{},out={};for(const [label,value] of Object.entries(values)){const key=label==='Title'?'Title':map[label]||FIELD_ALIASES[name]?.[label];if(!key||['LinkTitle','LinkTitleNoMenu','ID','Modified','Created'].includes(key))throw Error('Coluna não gravável ou ausente: '+name+' / '+label);out[key]=value}return out}
 /* Cadastro assistido: grava somente campos existentes, sem sobrescrever registros importados. */
 const FIELD_ALIASES={
  Pedidos:{'Title':'Title','Cliente':'Cliente','Descrição':'Descri_x00e7__x00e3_o','Data de entrega':'Datadeentrega','Situação':'Situa_x00e7__x00e3_o','Observações':'Observa_x00e7__x00f5_es','Prioridade':'Prioridade'},
  Frentes:{'Title':'Title','Pedido':'Pedido','Posição':'Posi_x00e7__x00e3_o','Descrição':'Descri_x00e7__x00e3_o','Quantidade':'Quantidade','Setor':'Setor','Status':'Status','Máquina':'M_x00e1_quina','Operador':'Operador','Próxima operação':'Pr_x00f3_ximaopera_x00e7__x00e3_','Fornecedor':'Fornecedor','Observações':'Observa_x00e7__x00f5_es'},
  'Operações':{'Title':'Title','Pedido':'Pedido','Sequência':'Sequ_x00ea_ncia','Setor':'Setor','Máquina':'M_x00e1_quina','Responsável':'Respons_x00e1_vel','Fornecedor':'Fornecedor','Concluída':'Conclu_x00ed_da','Observações':'Observa_x00e7__x00f5_es'}
 };
-function knownPayload(name,values){const known=new Set([...Object.values(columns[name]||{}),'Title']);const out={};for(const [label,value] of Object.entries(values)){if(value===undefined||value===null||value==='')continue;const internal=(columns[name]||{})[label]||FIELD_ALIASES[name]?.[label]||label;if(!known.has(internal))throw Error('Coluna não encontrada em '+name+': '+label+' ('+internal+'). Nenhum registro foi alterado.');out[internal]=value}return out}
+function knownPayload(name,values){return payload(name,Object.fromEntries(Object.entries(values).filter(([k,v])=>v!==undefined&&v!==null&&v!=='')))}
 function formInput(label,id,required=false,type='text',value=''){return `<label class="field">${esc(label)}<input id="${id}" type="${type}" value="${esc(value)}" ${required?'required':''}></label>`}
 function formSelect(label,id,options){return `<label class="field">${esc(label)}<select id="${id}">${options.map(x=>`<option value="${esc(x)}">${esc(x)}</option>`).join('')}</select></label>`}
-function formModal(title,content,onSave){$('modalRoot').innerHTML=`<div class="modalback"><div class="modal"><h2>${esc(title)}</h2><form id="pcpForm">${content}<div class="modalfooter"><button type="button" class="btn alt" id="cancelForm">Cancelar</button><button type="submit" class="btn" id="saveForm">Salvar no SharePoint</button></div></form></div></div>`;$('cancelForm').onclick=()=>{$('modalRoot').innerHTML=''};$('pcpForm').onsubmit=async e=>{e.preventDefault();if(busy)return;busy=true;$('saveForm').disabled=true;try{await onSave();$('modalRoot').innerHTML='';await sync()}catch(err){alert('Não foi possível salvar: '+err.message);status('Falha no cadastro: '+err.message,true)}finally{busy=false;const btn=$('saveForm');if(btn)btn.disabled=false}}}
+function formModal(title,content,onSave){$('modalRoot').innerHTML=`<div class="modalback"><div class="modal"><h2>${esc(title)}</h2><form id="pcpForm">${content}<div class="modalfooter"><button type="button" class="btn alt" id="cancelForm">Cancelar</button><button type="submit" class="btn" id="saveForm">Salvar no SharePoint</button></div></form></div></div>`;$('cancelForm').onclick=()=>{$('modalRoot').innerHTML=''};$('pcpForm').onsubmit=async e=>{e.preventDefault();if(!canEdit())return;busy=true;lockUI();try{await onSave();$('modalRoot').innerHTML='';await sync()}catch(err){alert('Não foi possível confirmar o cadastro: '+err.message);await sync();status('Confira os dados antes de repetir o cadastro.',true)}finally{busy=false; $('refresh').disabled=!account; $('logout').disabled=false;render();if($('pcpForm'))$('pcpForm').querySelectorAll('button').forEach(b=>b.disabled=false)}}}
 function value(id){return $(id)?.value.trim()||''}
 function ensureUnique(name,id){if(items(name).some(x=>String(get(x,name,'Title','ID Original','Pedido')).trim().toLowerCase()===id.trim().toLowerCase()))throw Error('Já existe registro com este identificador: '+id)}
 async function createItem(name,values){if(!account)throw Error('Entre com sua conta Microsoft.');const access=await token();return writeGraph(apiRoot(name),'POST',{fields:knownPayload(name,values)},access)}
-function openOrderForm(){formModal('Novo pedido',`<p class="muted">Cadastre o pedido primeiro. Depois adicione quantas frentes forem necessárias.</p><div class="formgrid">${formInput('Número do pedido','fOrder',true)}${formInput('Cliente','fClient',true)}${formInput('Descrição','fDescription')}${formInput('Data de entrega','fDelivery',false,'date')}</div>${formInput('Observações','fNotes')}`,async()=>{const id=value('fOrder');if(!id||!value('fClient'))throw Error('Preencha pedido e cliente.');ensureUnique('Pedidos',id);await createItem('Pedidos',{'Title':id,'Cliente':value('fClient'),'Descrição':value('fDescription'),'Data de entrega':value('fDelivery')||undefined,'Observações':value('fNotes')});page='pedidos';alert('Pedido criado. Agora use Nova frente para cadastrar as peças desse pedido.')})}
-function openFrontForm(){const orders=items('Pedidos').map(x=>String(get(x,'Pedidos','Pedido','Title'))).filter(Boolean);const opts=orders.map(x=>`<option value="${esc(x)}">${esc(x)}</option>`).join('');formModal('Nova frente de fabricação',`<p class="muted">Uma frente corresponde a uma posição/peça. Um pedido pode ter várias frentes.</p><div class="formgrid"><label class="field">Pedido<select id="fParent" required><option value="">Selecione</option>${opts}</select></label>${formInput('ID da frente (único)','fFrontId',true)}${formInput('Posição','fPos',true)}${formInput('Descrição da peça','fPiece',true)}${formInput('Quantidade','fQty',true,'number','1')}${formSelect('Status inicial','fStatus',['Aguardando confirmação','Liberado'])}</div>${formInput('Observações / material','fFrontNotes')}`,async()=>{const order=value('fParent'),id=value('fFrontId'),qty=Number(value('fQty'));if(!orders.includes(order))throw Error('Selecione um pedido existente.');if(!id||!value('fPos')||!value('fPiece')||!Number.isInteger(qty)||qty<1)throw Error('Preencha os campos obrigatórios e informe quantidade inteira positiva.');ensureUnique('Frentes',id);await createItem('Frentes',{'Title':id,'Pedido':order,'Posição':value('fPos'),'Descrição':value('fPiece'),'Quantidade':qty,'Status':value('fStatus'),'Observações':value('fFrontNotes')});page='frentes';alert('Frente criada. Abra Ver roteiro e use Adicionar operação para montar o processo.')})}
-function openOperationForm(frontId){const front=items('Frentes').find(x=>String(x.id)===String(frontId));if(!front){alert('Frente não encontrada.');return}const id=String(get(front,'Frentes','ID Original','Title')).trim();const ops=linkedOps(front);const seq=Math.max(0,...ops.map(o=>Number(get(o,'Operações','Sequência')||0)))+1;formModal('Adicionar operação — '+id,`<p class="muted">A operação será adicionada ao final do roteiro. Não altera operações anteriores.</p><div class="formgrid">${formInput('Sequência','fSeq',true,'number',String(seq))}${formInput('Setor / processo','fSector',true)}${formInput('Máquina','fMachine')}${formInput('Responsável','fWorker')}${formInput('Fornecedor externo','fVendor')}</div>${formInput('Observações','fOpNotes')}`,async()=>{const sequence=Number(value('fSeq')),sector=value('fSector');if(!Number.isInteger(sequence)||sequence<1||!sector)throw Error('Informe sequência válida e setor.');if(ops.some(o=>Number(get(o,'Operações','Sequência'))===sequence))throw Error('Esta sequência já existe. Use uma sequência livre.');const title=id+'|'+String(sequence).padStart(3,'0');ensureUnique('Operações',title);await createItem('Operações',{'Title':title,'Pedido':get(front,'Frentes','Pedido'),'Sequência':sequence,'Setor':sector,'Máquina':value('fMachine'),'Responsável':value('fWorker'),'Fornecedor':value('fVendor'),'Concluída':false,'Observações':value('fOpNotes')});alert('Operação adicionada. Atualize o roteiro para visualizar a nova etapa.')})}
+function openOrderForm(){if(!canEdit())return;formModal('Novo pedido',`<p class="muted">Cadastre o pedido primeiro. Depois adicione quantas frentes forem necessárias.</p><div class="formgrid">${formInput('Número do pedido','fOrder',true)}${formInput('Cliente','fClient',true)}${formInput('Descrição','fDescription')}${formInput('Data de entrega','fDelivery',false,'date')}</div>${formInput('Observações','fNotes')}`,async()=>{const id=value('fOrder');if(!id||!value('fClient'))throw Error('Preencha pedido e cliente.');ensureUnique('Pedidos',id);await createItem('Pedidos',{'Title':id,'Cliente':value('fClient'),'Descrição':value('fDescription'),'Data de entrega':value('fDelivery')||undefined,'Observações':value('fNotes')});page='pedidos';alert('Pedido criado. Agora use Nova frente para cadastrar as peças desse pedido.')})}
+function openFrontForm(){if(!canEdit())return;const orders=items('Pedidos').map(x=>String(get(x,'Pedidos','Pedido','Title'))).filter(Boolean);const opts=orders.map(x=>`<option value="${esc(x)}">${esc(x)}</option>`).join('');formModal('Nova frente de fabricação',`<p class="muted">Uma frente corresponde a uma posição/peça. Um pedido pode ter várias frentes.</p><div class="formgrid"><label class="field">Pedido<select id="fParent" required><option value="">Selecione</option>${opts}</select></label>${formInput('ID da frente (único)','fFrontId',true)}${formInput('Posição','fPos',true)}${formInput('Descrição da peça','fPiece',true)}${formInput('Quantidade','fQty',true,'number','1')}${formSelect('Status inicial','fStatus',['Aguardando confirmação','Liberado'])}</div>${formInput('Observações / material','fFrontNotes')}`,async()=>{const order=value('fParent'),id=value('fFrontId'),qty=Number(value('fQty'));if(!orders.includes(order))throw Error('Selecione um pedido existente.');if(!id||!value('fPos')||!value('fPiece')||!Number.isInteger(qty)||qty<1)throw Error('Preencha os campos obrigatórios e informe quantidade inteira positiva.');ensureUnique('Frentes',id);await createItem('Frentes',{'Title':id,'Pedido':order,'Posição':value('fPos'),'Descrição':value('fPiece'),'Quantidade':qty,'Status':value('fStatus'),'Observações':value('fFrontNotes')});page='frentes';alert('Frente criada. Abra Ver roteiro e use Adicionar operação para montar o processo.')})}
+/* PCP 0.8.1 — edição controlada de frentes e roteiros. */
+const STATUS_OPTIONS=['Aguardando confirmação','Bloqueado','Liberado','Na fila','Em fabricação','Serviço externo','Aguardando retorno','Concluído','Finalizado'];
+const finished=s=>['Concluído','Finalizado'].includes(s);
+const done=o=>[true,1,'1','true','sim'].includes(typeof get(o,'Operações','Concluída')==='string'?get(o,'Operações','Concluída').toLowerCase():get(o,'Operações','Concluída'));
+const sid=x=>String(x?.id??'');
+const same=(a,b)=>sid(a)===sid(b);
+const frontBy=id=>items('Frentes').find(x=>sid(x)===String(id));
+const opLabel=o=>String(get(o,'Operações','Setor')||'Operação sem nome');
+const opSeq=o=>Number(get(o,'Operações','Sequência'));
+const nextOp=ops=>ops.find(o=>!done(o));
+const norm=s=>String(s??'').trim().toLocaleLowerCase('pt-BR').normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+const canEdit=()=>!!account&&ready&&!busy&&!syncing;
+function frontKey(x){return String(get(x,'Frentes','ID Original','Title')).trim()}
+function routeFor(front,rows=items('Operações')){
+ const id=frontKey(front), title=String(front.fields?.Title||'').trim();
+ return rows.filter(o=>{
+  const explicit=String(get(o,'Operações','ID Frente')||'').split('|')[0].trim();
+  const prefix=String(o.fields?.Title||'').split('|')[0].trim();
+  return id&&[id,title].filter(Boolean).includes(explicit||prefix);
+ }).sort((a,b)=>opSeq(a)-opSeq(b)||sid(a).localeCompare(sid(b),undefined,{numeric:true}));
+}
+function routeProblem(ops){
+ const seq=ops.map(opSeq);
+ if(seq.some(n=>!Number.isSafeInteger(n)||n<1)||new Set(seq).size!==seq.length)return 'Sequências inválidas ou repetidas. Corrija a numeração das etapas pendentes.';
+ if(ops.some((o,i)=>done(o)&&ops.slice(0,i).some(p=>!done(p))))return 'Há etapas concluídas depois de uma etapa pendente. Revise o checklist antes de avançar.';
+ return '';
+}
+function mismatch(front){
+ const ops=linkedOps(front),next=nextOp(ops);
+ if(!ops.length)return '';
+ const problem=routeProblem(ops);if(problem)return problem;
+ if(!next)return finished(frontStatus(front))?'':'Roteiro concluído, mas cartão ainda aberto.';
+ if(finished(frontStatus(front)))return 'Cartão concluído com operação pendente.';
+ const current=norm(get(front,'Frentes','Próxima operação'));
+ if(current!==norm(opLabel(next)))return 'Próxima operação pendente: '+opLabel(next);
+ if(norm(get(front,'Frentes','Setor'))!==norm(get(next,'Operações','Setor')))return 'Conferir setor da próxima operação: '+opLabel(next);
+ // Compare sector/assignment only if there is an explicit planned value.
+ const expected=get(next,'Operações','Máquina'),worker=get(next,'Operações','Responsável');
+ if(expected&&norm(expected)!==norm(get(front,'Frentes','Máquina')))return 'Máquina diferente da próxima operação.';
+ if(worker&&norm(worker)!==norm(get(front,'Frentes','Operador')))return 'Operador diferente da próxima operação.';
+ return '';
+}
+function suggestionList(...pairs){
+ return [...new Set(pairs.flatMap(([name,label])=>items(name).map(x=>String(get(x,name,label)||'').trim()).filter(Boolean)))].sort((a,b)=>a.localeCompare(b,'pt-BR'));
+}
+function suggest(label,id,initial,options){
+ return `<label class="field">${esc(label)}<input id="${id}" list="${id}List" value="${esc(initial)}" autocomplete="off"><datalist id="${id}List">${options.map(x=>`<option value="${esc(x)}"></option>`).join('')}</datalist></label>`;
+}
+const machines=()=>suggestionList(['Frentes','Máquina'],['Operações','Máquina']);
+const workers=()=>suggestionList(['Frentes','Operador'],['Operações','Responsável']);
+const sectors=()=>suggestionList(['Frentes','Setor'],['Operações','Setor']);
+const vendors=()=>suggestionList(['Frentes','Fornecedor'],['Operações','Fornecedor']);
+function textArea(label,id,initial=''){return `<label class="field">${esc(label)}<textarea rows="4" id="${id}">${esc(initial)}</textarea></label>`}
+function selectValue(label,id,options,initial){return `<label class="field">${esc(label)}<select id="${id}">${[...new Set([initial,...options])].map(x=>`<option value="${esc(x)}" ${x===initial?'selected':''}>${esc(x||'Não definido')}</option>`).join('')}</select></label>`}
+function lockUI(){document.querySelectorAll('button').forEach(b=>b.disabled=true)}
+function showFront(id){
+ const front=frontBy(id);if(!front)return;
+ const ops=linkedOps(front),next=nextOp(ops),problem=routeProblem(ops),warning=mismatch(front),disabled=canEdit()?'':'disabled';
+ const pct=ops.length?Math.round(100*ops.filter(done).length/ops.length):0;
+ $('modalRoot').innerHTML=`<div class="modalback"><div class="modal route-modal" role="dialog" aria-modal="true" aria-label="Roteiro">
+ <div class="route-top"><div><h2>${esc(frontTitle(front))}</h2><p class="muted">Pedido: ${esc(get(front,'Frentes','Pedido'))} · Posição: ${esc(get(front,'Frentes','Posição'))} · Quantidade: ${esc(get(front,'Frentes','Quantidade')||'—')}</p></div><button class="btn alt" id="closeModal">Fechar</button></div>
+ <p>${esc(get(front,'Frentes','Descrição'))}</p><div class="route-summary"><div><small>Status</small><b>${esc(frontStatus(front))}</b></div><div><small>Setor</small><b>${esc(get(front,'Frentes','Setor')||'—')}</b></div><div><small>Máquina</small><b>${esc(get(front,'Frentes','Máquina')||'—')}</b></div><div><small>Operador</small><b>${esc(get(front,'Frentes','Operador')||'—')}</b></div></div>
+ <p class="muted">Próxima operação no cartão: ${esc(get(front,'Frentes','Próxima operação')||'Não definida')}</p>
+ ${warning?`<div class="notice"><b>Conferir cartão</b><p>${esc(warning)}</p>${!problem?`<button class="btn warn" id="alignFront" ${disabled}>Ajustar cartão ao roteiro</button>`:''}</div>`:''}
+ <div class="toolbar"><button class="btn alt" id="editFront" ${disabled}>Editar frente</button><button class="btn" id="addOp" ${disabled}>+ Adicionar operação</button></div>
+ <h2 class="route-header">Roteiro / operações</h2><div class="progress-label"><span>${ops.filter(done).length} de ${ops.length} concluídas</span><b>${pct}%</b></div><div class="progress"><i style="width:${pct}%"></i></div>
+ ${ops.map((o,i)=>{const checked=done(o),current=same(o,next),laterCompleted=ops.slice(i+1).some(done);
+ return `<div class="step ${current?'current-step':''}"><div class="step-top"><b>${esc(opSeq(o))}. ${esc(opLabel(o))}</b><span class="tag ${checked?'green':current?'orange':''}">${checked?'Concluída':current?'Próxima operação':'Pendente'}</span></div>
+ <p class="muted">${[get(o,'Operações','Máquina'),get(o,'Operações','Responsável'),get(o,'Operações','Fornecedor')].filter(Boolean).map(esc).join(' · ')||'Sem atribuição'}</p>
+ ${get(o,'Operações','Observações')?`<p class="muted prewrap">${esc(get(o,'Operações','Observações'))}</p>`:''}
+ ${get(o,'Operações','Data de conclusão')&&checked?`<p class="muted">Concluída em ${date(get(o,'Operações','Data de conclusão'))}</p>`:''}
+ <div class="step-actions"><button class="mini" data-edit-op="${esc(o.id)}" ${disabled}>Editar</button>
+ ${checked?`<button class="mini" data-reopen="${esc(o.id)}" ${disabled} ${laterCompleted?'disabled title="Reabra primeiro as etapas concluídas posteriores"':''}>Reabrir</button>`:`
+ <button class="mini" data-move-up="${esc(o.id)}" ${disabled} ${problem||i===0||done(ops[i-1])?'disabled':''} aria-label="Mover para cima">↑</button>
+ <button class="mini" data-move-down="${esc(o.id)}" ${disabled} ${problem||i===ops.length-1||done(ops[i+1])?'disabled':''} aria-label="Mover para baixo">↓</button>
+ <button class="mini danger" data-remove="${esc(o.id)}" ${disabled} ${laterCompleted?'disabled':''}>Excluir</button>
+ ${current&&!problem?`<button class="btn" data-complete="${esc(o.id)}" ${disabled}>Concluir operação</button>`:''}`}</div></div>`}).join('')||'<div class="empty">Nenhuma operação vinculada. Adicione a primeira etapa do roteiro.</div>'}
+ <div class="modalfooter"><button class="btn alt" id="closeBottom">Fechar</button></div></div></div>`;
+ const close=()=>{$('modalRoot').innerHTML=''};
+ $('closeModal').onclick=close;$('closeBottom').onclick=close;
+ $('editFront').onclick=()=>openEditFront(id);$('addOp').onclick=()=>openOperationForm(id);
+ if($('alignFront'))$('alignFront').onclick=()=>alignFront(id);
+ for(const [attr,fn] of [['edit-op',openEditOp],['reopen',reopenOperation],['remove',removeOperation],['complete',completeOperation],['move-up',(f,o)=>moveOperation(f,o,-1)],['move-down',(f,o)=>moveOperation(f,o,1)]]){
+  $('modalRoot').querySelectorAll('[data-'+attr+']').forEach(b=>b.onclick=()=>fn(id,b.getAttribute('data-'+attr)));
+ }
+}
+// Use the ETag of the loaded list item, never a wildcard.
+const etag=r=>r?.eTag||r?.['@odata.etag']||r?.fields?.['@odata.etag'];
+function checkVersion(previous,current){
+ if(!previous||!current||!etag(previous)||!etag(current)||etag(previous)!==etag(current))throw Error('Outro usuário alterou este registro ou a versão não pôde ser confirmada. Atualize os dados e tente novamente.');
+}
+function compareRoute(oldRows,newRows){
+ if(oldRows.length!==newRows.length)throw Error('O roteiro mudou em outro computador. Atualize os dados.');
+ for(const old of oldRows)checkVersion(old,newRows.find(n=>same(n,old)));
+}
+async function verifyFront(front,access){const fresh=await graph(apiRoot('Frentes')+'/'+encodeURIComponent(front.id)+'?$expand=fields',access);checkVersion(front,fresh);return fresh}
+async function verifyRoute(front,access){
+ const fresh=await verifyFront(front,access),rows=await all(apiRoot('Operações')+'?$expand=fields&$top=200',access);
+ const ops=routeFor(fresh,rows);compareRoute(linkedOps(front),ops);return {front:fresh,ops,allOps:rows};
+}
+function fieldChanges(name,row,values){
+ const out={};for(const [k,v] of Object.entries(values)){
+  const old=get(row,name,k);
+  if(String(old??'')!==String(v??''))out[k]=v;
+ }return out;
+}
+async function patchRow(name,row,values,ctx){
+ if(!Object.keys(values).length)return;
+ if(!etag(row))throw Error('Versão do registro indisponível. Atualize os dados.');
+ await writeGraph(apiRoot(name)+'/'+encodeURIComponent(row.id)+'/fields','PATCH',payload(name,values),ctx.access,etag(row));ctx.writes++;
+}
+async function postRow(name,values,ctx){const r=await writeGraph(apiRoot(name),'POST',{fields:knownPayload(name,values)},ctx.access);ctx.writes++;return r}
+function auditValue(v){return typeof v==='boolean'?(v?'Sim':'Não'):String(v??'')}
+async function audit(ctx,front,type,field,before,after,note=''){
+ const cut=(v,n=240)=>{const s=auditValue(v);return s.length>n?s.slice(0,n-1)+'…':s};
+ try{await writeGraph(apiRoot('Histórico'),'POST',{fields:knownPayload('Histórico',{'Title':cut(type+' - '+frontKey(front)),'ID Frente':frontKey(front),'Tipo de alteração':type,'Campo alterado':cut(field),'Valor anterior':cut(before),'Valor novo':cut(after),'Responsável':account?.username||'Usuário Microsoft','Data da alteração':new Date().toISOString(),'Observações':cut(note+' · Pedido: '+get(front,'Frentes','Pedido'))})},ctx.access)}
+ catch(e){ctx.warnings.push('Histórico: '+e.message)}
+}
+async function editFields(ctx,name,row,front,type,values,description){
+ const changes=fieldChanges(name,row,values);if(!Object.keys(changes).length)return;
+ await patchRow(name,row,changes,ctx);
+ for(const [k,v] of Object.entries(changes))await audit(ctx,front,type,k,get(row,name,k),v,description);
+}
+function simulated(row,name,values){return {...row,fields:{...row.fields,...payload(name,values)}}}
+function routePatch(front,oldOps,newOps,force=false){
+ const before=nextOp(oldOps),next=nextOp(newOps),statusNow=frontStatus(front);
+ if(!newOps.length)return {'Próxima operação':'','Status':finished(statusNow)?'Aguardando confirmação':statusNow};
+ if(!next)return {'Próxima operação':'Todas as operações concluídas','Status':'Concluído','Setor':'','Máquina':'','Operador':'','Fornecedor':''};
+ const changed=!before||!same(before,next);
+ if(!force&&!changed&&['Setor','Máquina','Responsável','Fornecedor'].every(k=>String(get(before,'Operações',k))===String(get(next,'Operações',k))))return {};
+ const updates={'Próxima operação':opLabel(next)};
+ if(changed||force||norm(opLabel(before))!==norm(opLabel(next)))updates['Setor']=get(next,'Operações','Setor')||'';
+ for(const [f,o] of [['Máquina','Máquina'],['Operador','Responsável'],['Fornecedor','Fornecedor']]){
+  const planned=get(next,'Operações',o)||'';
+  if(changed||force&&planned||String(get(before||next,'Operações',o))!==String(planned))updates[f]=planned;
+ }
+ if(finished(statusNow)||changed&&!['Bloqueado','Aguardando confirmação'].includes(statusNow))updates['Status']='Liberado';
+ return updates;
+}
+async function refreshCard(ctx,front,oldOps,newOps,force=false){
+ try{await editFields(ctx,'Frentes',front,front,'Atualização de frente',routePatch(front,oldOps,newOps,force),'Sincronização com roteiro')}
+ catch(e){ctx.warnings.push('Cartão: '+e.message+' — confira o roteiro e use Ajustar cartão ao roteiro.')}
+}
+async function mutate(frontId,work){
+ if(!canEdit())return;
+ busy=true;lockUI();const ctx={access:null,writes:0,warnings:[]};let failure=null;
+ try{ctx.access=await token();await work(ctx)}
+ catch(e){failure=e}
+ // Always refresh to avoid retrying against stale data, including after ambiguous failures.
+ const synced=await sync();busy=false; $('refresh').disabled=!account; $('logout').disabled=false;render();
+ if(frontId&&frontBy(frontId))showFront(frontId);else $('modalRoot').innerHTML='';
+ if(failure||ctx.warnings.length||!synced){
+  const msg=[failure?failure.message:'',...ctx.warnings,!synced?'Não foi possível recarregar os dados. Atualize antes de continuar.':''].filter(Boolean).join('\n');
+  const prefix=ctx.writes?'Alteração parcial ou concluída com ressalvas. Confira os dados; não repita automaticamente.':'Não foi possível confirmar a alteração. Confira os dados antes de tentar novamente.';
+  status(prefix+' '+msg,true);alert(prefix+'\n\n'+msg);
+ }else status(ctx.writes?'Alteração salva no SharePoint.':'Nenhuma alteração necessária.');
+}
+function editorForm(title,content,frontId,validate,save){
+ $('modalRoot').innerHTML=`<div class="modalback"><div class="modal route-modal"><h2>${esc(title)}</h2><form id="editForm">${content}<p class="muted" id="formError" role="alert"></p><div class="modalfooter"><button type="button" class="btn alt" id="cancelEditor">Cancelar</button><button type="submit" class="btn" ${canEdit()?'':'disabled'}>Salvar no SharePoint</button></div></form></div></div>`;
+ $('cancelEditor').onclick=()=>showFront(frontId);
+ $('editForm').onsubmit=e=>{e.preventDefault();if(!canEdit())return;let values;try{values=validate()}catch(err){$('formError').textContent=err.message;return}mutate(frontId,ctx=>save(ctx,values))};
+}
+function openEditFront(id){
+ const front=frontBy(id);if(!front||!canEdit())return;
+ const g=k=>get(front,'Frentes',k);
+ editorForm('Editar frente — '+frontKey(front),`<div class="info-box">Pedido(s): <b>${esc(g('Pedido'))}</b><br>ID fixo: ${esc(frontKey(front))}. Os vínculos do roteiro são preservados.</div>
+ <div class="formgrid">${formInput('Posição','edPos',true,'text',g('Posição'))}${formInput('Quantidade','edQty',true,'number',g('Quantidade')||'1')}${selectValue('Status','edStatus',STATUS_OPTIONS,frontStatus(front))}${suggest('Setor','edSector',g('Setor'),sectors())}${suggest('Máquina','edMachine',g('Máquina'),machines())}${suggest('Operador','edWorker',g('Operador'),workers())}${suggest('Fornecedor','edVendor',g('Fornecedor'),vendors())}${formInput('Etapa externa','edExt',false,'text',g('Etapa externa'))}</div>
+ ${formInput('Descrição','edDesc',true,'text',g('Descrição'))}${formInput('Próxima operação','edNext',false,'text',g('Próxima operação'))}${textArea('Observações / material','edNotes',g('Observações'))}
+ <p class="muted">Edite os dados atuais do cartão. Para alterar a sequência da fabricação, edite o roteiro. As observações importadas são mantidas no campo acima.</p>`,id,()=>{
+ const qty=Number(value('edQty'));if(!Number.isSafeInteger(qty)||qty<1||!value('edPos')||!value('edDesc'))throw Error('Informe posição, descrição e quantidade inteira positiva.');
+ if(finished(value('edStatus'))&&linkedOps(front).some(o=>!done(o)))throw Error('Ainda há operações pendentes. Conclua o roteiro antes de finalizar a frente.');
+ return {'Posição':value('edPos'),'Quantidade':qty,'Status':value('edStatus'),'Setor':value('edSector'),'Máquina':value('edMachine'),'Operador':value('edWorker'),'Fornecedor':value('edVendor'),'Etapa externa':value('edExt'),'Descrição':value('edDesc'),'Próxima operação':value('edNext'),'Observações':$('edNotes').value};
+ },async(ctx,values)=>{const verified=await verifyRoute(front,ctx.access);const fresh=verified.front;await editFields(ctx,'Frentes',fresh,fresh,'Edição de frente',values,'Dados do cartão');});
+}
+function operationFields(o,seq){
+ const g=k=>o?get(o,'Operações',k):'';
+ return `<div class="formgrid">${formInput('Sequência','edSeq',true,'number',seq)}${suggest('Setor / processo','edSector',g('Setor'),sectors())}${suggest('Máquina','edMachine',g('Máquina'),machines())}${suggest('Responsável','edWorker',g('Responsável'),workers())}${suggest('Fornecedor externo','edVendor',g('Fornecedor'),vendors())}</div>${textArea('Observações','edNotes',g('Observações'))}`;
+}
+function validatedOp(ops,existing){
+ const seq=Number(value('edSeq')),sector=value('edSector');
+ if(!Number.isSafeInteger(seq)||seq<1||!sector)throw Error('Informe sequência inteira positiva e setor/processo.');
+ if(ops.some(o=>!same(o,existing)&&opSeq(o)===seq))throw Error('Essa sequência já existe. Use os botões ↑/↓ para trocar a ordem.');
+ if(existing&&done(existing)&&seq!==opSeq(existing))throw Error('Não altere a ordem de uma etapa concluída. Reabra-a primeiro.');
+ if((!existing||seq!==opSeq(existing))&&ops.some(o=>done(o)&&opSeq(o)>=seq))throw Error('Não insira etapas antes de operações já concluídas.');
+ return {'Sequência':seq,'Setor':sector,'Máquina':value('edMachine'),'Responsável':value('edWorker'),'Fornecedor':value('edVendor'),'Observações':$('edNotes').value};
+}
+function uniqueOpTitle(front,allRows){
+ const prefix=frontKey(front)+'|';
+ const used=new Set(allRows.map(o=>String(o.fields?.Title||'')));
+ let title;do{title=prefix+'N'+crypto.randomUUID().replace(/-/g,'').slice(0,16)}while(used.has(title));
+ return title;
+}
+function openOperationForm(id){
+ const front=frontBy(id);if(!front||!canEdit())return;
+ const ops=linkedOps(front),seq=Math.max(0,...ops.map(opSeq).filter(Number.isFinite))+1;
+ editorForm('Adicionar operação — '+frontKey(front),operationFields(null,seq),id,()=>validatedOp(ops,null),async(ctx,values)=>{
+  const fresh=await verifyRoute(front,ctx.access);
+  const title=uniqueOpTitle(fresh.front,fresh.allOps);
+  const newRow=await postRow('Operações',{'Title':title,'Pedido':get(fresh.front,'Frentes','Pedido'),...values,'Concluída':false},ctx);
+  const row=simulated({id:newRow?.id||title,fields:{Title:title}},'Operações',{...values,'Concluída':false});
+  await audit(ctx,fresh.front,'Inclusão de operação','Roteiro','',opLabel(row),'Operação '+values['Sequência']+' · '+title);
+  await refreshCard(ctx,fresh.front,fresh.ops,[...fresh.ops,row].sort((a,b)=>opSeq(a)-opSeq(b)));
+ });
+}
+function openEditOp(id,opId){
+ const front=frontBy(id),ops=front?linkedOps(front):[],op=ops.find(o=>sid(o)===String(opId));if(!op||!canEdit())return;
+ editorForm('Editar operação — '+opLabel(op),`${done(op)?'<div class="notice">Esta operação já foi concluída. A edição ficará registrada no histórico; a conclusão não será alterada.</div>':''}${operationFields(op,opSeq(op))}`,id,()=>validatedOp(ops,op),async(ctx,values)=>{
+  const fresh=await verifyRoute(front,ctx.access),row=fresh.ops.find(o=>same(o,op));
+  await editFields(ctx,'Operações',row,fresh.front,'Edição de operação',values,'Operação '+opSeq(row)+' · '+row.fields.Title);
+  const updated=fresh.ops.map(o=>same(o,row)?simulated(o,'Operações',values):o).sort((a,b)=>opSeq(a)-opSeq(b));
+  await refreshCard(ctx,fresh.front,fresh.ops,updated);
+ });
+}
+function chooseRoute(id,opId){
+ const front=frontBy(id),ops=front?linkedOps(front):[],op=ops.find(o=>sid(o)===String(opId));return {front,ops,op};
+}
+async function completeOperation(id,opId){
+ const {front,ops,op}=chooseRoute(id,opId);if(!op||!canEdit()||done(op)||!same(op,nextOp(ops))||routeProblem(ops))return;
+ if(!confirm('Concluir '+opSeq(op)+' — '+opLabel(op)+'? O cartão avançará para a próxima etapa.'))return;
+ await mutate(id,async ctx=>{
+  const fresh=await verifyRoute(front,ctx.access),row=fresh.ops.find(o=>same(o,op));
+  const values={'Concluída':true,'Data de conclusão':new Date().toISOString()};
+  await patchRow('Operações',row,values,ctx);
+  await audit(ctx,fresh.front,'Conclusão de operação','Concluída','Não','Sim',opLabel(row)+' · '+row.fields.Title);
+  await refreshCard(ctx,fresh.front,fresh.ops,fresh.ops.map(o=>same(o,row)?simulated(o,'Operações',values):o));
+ });
+}
+async function reopenOperation(id,opId){
+ const {front,ops,op}=chooseRoute(id,opId);if(!op||!canEdit()||!done(op)||ops.slice(ops.indexOf(op)+1).some(done))return;
+ if(!confirm('Reabrir '+opLabel(op)+'? A data de conclusão será limpa e o cartão voltará à etapa pendente.'))return;
+ await mutate(id,async ctx=>{
+  const fresh=await verifyRoute(front,ctx.access),row=fresh.ops.find(o=>same(o,op));
+  const values={'Concluída':false,'Data de conclusão':null};
+  await patchRow('Operações',row,values,ctx);
+  await audit(ctx,fresh.front,'Reabertura de operação','Concluída','Sim · '+get(row,'Operações','Data de conclusão'),'Não',opLabel(row)+' · '+row.fields.Title);
+  await refreshCard(ctx,fresh.front,fresh.ops,fresh.ops.map(o=>same(o,row)?simulated(o,'Operações',values):o));
+ });
+}
+async function removeOperation(id,opId){
+ const {front,ops,op}=chooseRoute(id,opId);if(!op||!canEdit()||done(op)||ops.slice(ops.indexOf(op)+1).some(done))return;
+ if(!confirm('Excluir a operação pendente '+opSeq(op)+' — '+opLabel(op)+'? Apenas esta etapa será removida.'))return;
+ await mutate(id,async ctx=>{
+  const fresh=await verifyRoute(front,ctx.access),row=fresh.ops.find(o=>same(o,op));
+  await writeGraph(apiRoot('Operações')+'/'+encodeURIComponent(row.id),'DELETE',undefined,ctx.access,etag(row));ctx.writes++;
+  await audit(ctx,fresh.front,'Exclusão de operação','Roteiro',opSeq(row)+' — '+opLabel(row),'Removida',row.fields.Title);
+  await refreshCard(ctx,fresh.front,fresh.ops,fresh.ops.filter(o=>!same(o,row)));
+ });
+}
+async function moveOperation(id,opId,direction){
+ const {front,ops,op}=chooseRoute(id,opId),other=ops[ops.indexOf(op)+direction];
+ if(!op||!other||done(op)||done(other)||!canEdit()||routeProblem(ops))return;
+ await mutate(id,async ctx=>{
+  const fresh=await verifyRoute(front,ctx.access),a=fresh.ops.find(o=>same(o,op)),b=fresh.ops.find(o=>same(o,other));
+  const aSeq=opSeq(a),bSeq=opSeq(b);
+  // Swap through an unused sequence so there are no transient duplicate numbers.
+  const temp=Math.max(...fresh.ops.map(opSeq))+1;
+  await patchRow('Operações',a,{'Sequência':temp},ctx);
+  try{
+   await patchRow('Operações',b,{'Sequência':aSeq},ctx);
+   const moved=await graph(apiRoot('Operações')+'/'+encodeURIComponent(a.id)+'?$expand=fields',ctx.access);
+   if(opSeq(moved)!==temp||done(moved))throw Error('A primeira etapa foi alterada durante a troca.');
+   await patchRow('Operações',moved,{'Sequência':bSeq},ctx);
+  }catch(e){await audit(ctx,fresh.front,'Reordenação parcial','Sequência',aSeq,'Conferir roteiro','Falha na troca '+a.fields.Title+' / '+b.fields.Title);throw Error('A troca de ordem não terminou. Confira as sequências e ajuste pelo botão Editar. '+e.message)}
+  await audit(ctx,fresh.front,'Reordenação de roteiro','Sequência',aSeq+' / '+bSeq,bSeq+' / '+aSeq,a.fields.Title+' / '+b.fields.Title);
+  const updated=fresh.ops.map(o=>same(o,a)?simulated(o,'Operações',{'Sequência':bSeq}):same(o,b)?simulated(o,'Operações',{'Sequência':aSeq}):o).sort((a,b)=>opSeq(a)-opSeq(b));
+  await refreshCard(ctx,fresh.front,fresh.ops,updated);
+ });
+}
+async function alignFront(id){
+ const front=frontBy(id),ops=front?linkedOps(front):[];if(!front||!ops.length||!canEdit()||routeProblem(ops))return;
+ if(!confirm('Atualizar os dados do cartão conforme a primeira operação pendente? O checklist não será alterado.'))return;
+ await mutate(id,async ctx=>{const fresh=await verifyRoute(front,ctx.access);await refreshCard(ctx,fresh.front,fresh.ops,fresh.ops,true)});
+}
 
 async function init(){if(!window.msal)throw Error('Não foi possível carregar a biblioteca de autenticação Microsoft.');client=new msal.PublicClientApplication({auth:{clientId:CLIENT,authority:'https://login.microsoftonline.com/'+TENANT,redirectUri:'https://mdapcp.github.io/pcp-mda-service/'},cache:{cacheLocation:'sessionStorage'}});await client.initialize();await client.handleRedirectPromise();account=client.getAllAccounts()[0]||null;updateAuth();if(account)await sync()}
 function updateAuth(){$('who').textContent=account?.username||'Desconectado';$('login').hidden=!!account;$('logout').hidden=!account;$('refresh').disabled=!account}
 async function token(){try{return (await client.acquireTokenSilent({scopes:['User.Read','Sites.Selected'],account})).accessToken}catch(e){return (await client.acquireTokenPopup({scopes:['User.Read','Sites.Selected'],account})).accessToken}}
 async function graph(url,access){const r=await fetch(url,{headers:{Authorization:'Bearer '+access}});if(!r.ok){const text=await r.text();throw Error('Graph HTTP '+r.status+': '+text.slice(0,240))}return r.json()}
 async function all(url,access){let result=[];while(url){const res=await graph(url,access);result.push(...(res.value||[]));url=res['@odata.nextLink']||null}return result}
-async function sync(){if(!account)return; $('refresh').disabled=true;status('Consultando listas do SharePoint...');try{const access=await token(),next={},meta={};for(const [name,id] of Object.entries(LISTS)){status('Carregando '+name+'...');const root='https://graph.microsoft.com/v1.0/sites/'+SITE+'/lists/'+id;const [cols,rows]=await Promise.all([all(root+'/columns?$select=name,displayName',access),all(root+'/items?$expand=fields&$top=200',access)]);meta[name]=Object.fromEntries(cols.map(c=>[c.displayName,c.name]));next[name]=rows;}columns=meta;db=next;lastSync=new Date().toLocaleString('pt-BR');status('Conectado ao SharePoint · Atualizado em '+lastSync+' · '+Object.entries(db).map(([k,v])=>k+': '+v.length).join(' | '));render()}catch(e){status('Falha ao carregar dados: '+e.message,true)}finally{$('refresh').disabled=false}}
+async function sync(){if(!account||syncing)return false;syncing=true;ready=false;$('refresh').disabled=true;status('Consultando listas do SharePoint...');try{const access=await token(),next={},meta={};for(const [name,id] of Object.entries(LISTS)){status('Carregando '+name+'...');const root='https://graph.microsoft.com/v1.0/sites/'+SITE+'/lists/'+id;const [cols,rows]=await Promise.all([all(root+'/columns?$select=name,displayName',access),all(root+'/items?$expand=fields&$top=200',access)]);meta[name]=Object.fromEntries(cols.filter(c=>!['LinkTitle','LinkTitleNoMenu'].includes(c.name)).map(c=>[c.displayName,c.name]));next[name]=rows;}columns=meta;db=next;lastSync=new Date().toLocaleString('pt-BR');ready=true;status('Conectado ao SharePoint · Atualizado em '+lastSync+' · '+Object.entries(db).map(([k,v])=>k+': '+v.length).join(' | '));return true}catch(e){status('Falha ao carregar dados: '+e.message,true);return false}finally{syncing=false;$('refresh').disabled=!account||busy;$('logout').disabled=busy;render()}}
 $('login').onclick=async()=>{try{const res=await client.loginPopup({scopes:['User.Read','Sites.Selected']});account=res.account;updateAuth();await sync()}catch(e){status('Falha no login: '+e.message,true)}};
-$('refresh').onclick=sync;
-$('logout').onclick=async()=>{await client.logoutPopup({account});account=null;db={};updateAuth();status('Desconectado.');render()};
+$('refresh').onclick=()=>{if(!busy){$('modalRoot').innerHTML='';sync()}};
+$('logout').onclick=async()=>{await client.logoutPopup({account});account=null;ready=false;db={};$('modalRoot').innerHTML='';updateAuth();status('Desconectado.');render()};
 render();init().catch(e=>status('Erro de inicialização: '+e.message,true));
 </script></body></html>
